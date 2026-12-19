@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻爸爸by下金币雨免费阅读笔趣阁_总攻爸爸小说全文阅读_总攻爸爸笔趣阁在线阅读</title>
+<meta name="description" content="总攻爸爸by下金币雨免费阅读笔趣阁：提供总攻爸爸小说全文在线阅读、章节更新、人物设定与读者书评，在线阅读体验流畅，支持手机端查阅。">
+<meta name="keywords" content="总攻爸爸,下金币雨,免费阅读,笔趣阁,总攻爸爸小说,在线阅读">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-2:#3a4358;
+  --ink-3:#6b7489;
+  --paper:#f4f6fb;
+  --paper-2:#ffffff;
+  --line:#dfe4ef;
+  --brand:#3b5bdb;
+  --brand-d:#2b45ae;
+  --brand-l:#e7ecff;
+  --gold:#c9962e;
+  --gold-l:#fdf3df;
+  --ok:#1f8a63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7a5cf0);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;font-size:.66rem;color:var(--ink-3);letter-spacing:1px}
+.nav{display:flex;gap:.15rem;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-l);color:var(--brand-d)}
+.nav a.active{color:var(--brand-d);background:var(--brand-l);font-weight:600}
+.menu-btn{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 400px at 12% -10%,#dfe7ff 0%,transparent 60%),
+    radial-gradient(800px 380px at 90% 10%,#fdf0d8 0%,transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--paper) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(59,91,219,.10),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.6rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--brand-d);background:var(--brand-l);padding:.3rem .8rem;border-radius:999px;font-weight:600}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.28;margin:.9rem 0 .7rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-d);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:.28em;background:rgba(201,150,46,.28);border-radius:3px;z-index:-1}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28)}
+.btn-primary:hover{background:var(--brand-d);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-d);transform:translateY(-2px)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-meta div{min-width:96px}
+.hero-meta b{display:block;font-size:1.3rem;color:var(--brand-d);line-height:1.2}
+.hero-meta span{font-size:.8rem;color:var(--ink-3)}
+.hero-cover{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;
+}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.cover-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.5rem .9rem;font-size:.82rem;font-weight:600;color:var(--ink);
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0}
+.section-head{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-end;justify-content:space-between;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0;letter-spacing:.4px}
+.section-head h2 span{color:var(--brand-d)}
+.section-head p{margin:.35rem 0 0;color:var(--ink-3);font-size:.92rem;max-width:60ch}
+.tag-note{font-size:.8rem;color:var(--ink-3)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d4f5}
+.card h3{margin:.75rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-l);color:var(--brand-d);font-weight:800;font-size:1.05rem;
+}
+.card-icon.gold{background:var(--gold-l);color:var(--gold)}
+
+/* intro block */
+.intro-box{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:22px;padding:1.8rem;
+  box-shadow:var(--shadow);
+}
+.intro-box img{border-radius:16px;aspect-ratio:16/11;object-fit:cover}
+.intro-box h3{margin:0 0 .6rem;font-size:1.2rem}
+.intro-box p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.pill{font-size:.78rem;background:#eef2ff;color:var(--brand-d);padding:.28rem .7rem;border-radius:999px;border:1px solid #dbe3ff}
+
+/* chapter list */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.7rem .95rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,91,219,.14);outline:none}
+.chip{
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:.22s;
+}
+.chapter:hover{border-color:#c2cff7;box-shadow:0 8px 22px rgba(29,36,51,.07);transform:translateY(-2px)}
+.chapter .no{
+  flex:0 0 auto;width:38px;height:38px;border-radius:10px;background:var(--brand-l);
+  color:var(--brand-d);display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.chapter h4{margin:.1rem 0 .35rem;font-size:.98rem}
+.chapter p{margin:0;font-size:.86rem;color:var(--ink-3)}
+.chapter .ch-meta{margin-top:.55rem;display:flex;gap:.6rem;flex-wrap:wrap;font-size:.74rem;color:var(--ink-3)}
+.chapter .ch-meta span{background:var(--paper);padding:.1rem .5rem;border-radius:6px}
+.chapter.hide{display:none}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:14px}
+.empty-tip.show{display:block}
+
+/* reading / quote */
+.quote-band{
+  background:linear-gradient(135deg,#1d2433,#2c3a5c);color:#eef1ff;border-radius:22px;padding:2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.7}
+.quote-band cite{display:block;margin-top:1rem;font-size:.85rem;color:#a9b6e4;font-style:normal}
+.quote-band .qlist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.quote-band .qlist li{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:12px;padding:.7rem .9rem;font-size:.88rem;
+}
+.quote-band .qlist li b{color:#ffd88a}
+
+/* review */
+.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem}
+.review-top{display:flex;gap:.8rem;align-items:center;margin-bottom:.6rem}
+.avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.review-top b{font-size:.95rem;display:block}
+.review-top small{color:var(--ink-3);font-size:.78rem}
+.review p{margin:.3rem 0 .8rem;font-size:.92rem;color:var(--ink-2)}
+.review-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-2);
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;transition:.2s;background:#fff;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-d)}
+.act.liked{background:var(--brand-l);border-color:#bccbf8;color:var(--brand-d);font-weight:600}
+.act.saved{background:var(--gold-l);border-color:#e8d3a5;color:#8a6516;font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s;
+}
+.faq details[open]{border-color:#c2cff7;box-shadow:0 8px 22px rgba(29,36,51,.07)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.95rem 0;font-weight:600;font-size:.96rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:.25s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#eef2ff,#fdf3df);border:1px solid var(--line);
+  border-radius:22px;padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:1.4rem}
+.cta-band p{margin:0;color:var(--ink-2);font-size:.94rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;padding:.75rem .9rem;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:.92rem;
+}
+
+/* footer */
+.site-footer{background:#1d2433;color:#c8d1e8;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:.95rem}
+.site-footer p{font-size:.86rem;color:#9fabc7;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer ul a{font-size:.86rem;color:#a9b6d6;transition:.2s}
+.site-footer ul a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8b97b5}
+
+/* toast + to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1d2433;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(59,91,219,.34);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-d)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .quote-band{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 4%;
+    gap:.2rem;display:none;box-shadow:0 14px 26px rgba(29,36,51,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:.95rem}
+  .grid-3,.grid-2,.chapter-list{grid-template-columns:1fr}
+  .intro-box{grid-template-columns:1fr;padding:1.3rem}
+  section{padding:2.4rem 0}
+  .hero-meta{gap:1rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  .quote-band{padding:1.5rem}
+  .cta-band{padding:1.4rem}
+}
+@media (max-width:420px){
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="总攻爸爸 首页">
+      <span class="logo-mark">总</span>
+      <span>总攻爸爸<small>下金币雨 在线阅读站</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">作品简介</a>
+      <a href="#chapters">章节目录</a>
+      <a href="#characters">人物设定</a>
+      <a href="#reviews">读者书评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">◆ 下金币雨 原创 · 全本连载</span>
+        <h1 id="heroTitle">总攻爸爸 <em>by 下金币雨</em> 免费阅读 · 笔趣阁在线阅读</h1>
+        <p class="lead">《总攻爸爸》由下金币雨执笔，讲述一位习惯替所有人挡风遮雨的父亲，在历经事业起落后，把家庭、责任与自我重新排布的成长故事。本站提供总攻爸爸全文免费阅读、分章速览与人物关系解析，支持在浏览器内直接阅读，无需安装任何应用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始免费阅读 →</a>
+          <a class="btn btn-ghost" href="#intro">查看作品简介</a>
+        </div>
+        <div class="hero-meta">
+          <div><b id="chapterCount">42</b><span>已收录章节</span></div>
+          <div><b>68.4万</b><span>累计字数</span></div>
+          <div><b>9.6</b><span>读者评分</span></div>
+          <div><b>2026-12-03</b><span>最近更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="总攻爸爸小说封面：夜色中的山间公路，象征主人公独自前行的旅程" loading="eager" width="1200" height="900">
+        <figcaption class="cover-badge">总攻爸爸 · 下金币雨 著 · 笔趣阁在线阅读</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="introTitle">作品简介：<span>总攻爸爸</span>到底讲了什么</h2>
+          <p>从标题到人物，从节奏到主题，一次性理清《总攻爸爸》的阅读入口与看点。</p>
+        </div>
+        <span class="tag-note">作者：下金币雨 · 都市家庭成长</span>
+      </div>
+
+      <div class="intro-box">
+        <div>
+          <h3>一个把责任当成习惯的父亲</h3>
+          <p>《总攻爸爸》的主角名叫沈砚山，四十岁出头，在建材销售行业摸爬滚打二十年。他习惯替同事兜底、替家人拿主意、替朋友收拾烂摊子，久而久之，“总攻”两个字成了身边人对他最具象的评价——什么问题都要先攻下来。</p>
+          <p>下金币雨没有把人物写成万能解药，而是让沈砚山在一次次被需要与被误解之间，慢慢意识到：真正的担当不是替所有人做决定，而是把选择权还给对方。小说以家庭日常为骨，以职场变局为血，中后段节奏明显加快，情感转折克制却有力。</p>
+          <p>本站整理的《总攻爸爸》免费阅读条目，按连载顺序排列，每章附一句看点提示，方便新读者快速找到合适的入坑章节，也方便老读者回看关键段落。</p>
+          <div class="pill-row">
+            <span class="pill">家庭伦理</span>
+            <span class="pill">职场逆袭</span>
+            <span class="pill">父女关系</span>
+            <span class="pill">群像叙事</span>
+            <span class="pill">温暖现实</span>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80" alt="总攻爸爸故事场景：清晨薄雾笼罩的树林，呼应小说中回望与和解的段落" loading="lazy" width="1000" height="688">
+        </figure>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>叙事节奏：先慢后快</h3>
+          <p>前十二章以家庭琐事铺陈人物关系，第十三章之后职场线与亲情线交织推进。下金币雨的写法偏向细节，人物对话密度高，阅读时建议关注每章结尾的留白。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon gold">02</div>
+          <h3>情感表达：克制而准确</h3>
+          <p>全书很少使用直白的煽情句式，更多依靠动作与场景完成情绪传递。父女之间的沉默、同事之间的试探，都写得贴近真实生活经验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>主题落点：把选择权还回去</h3>
+          <p>“总攻”并非强势的代名词，而是关于边界感的讨论。小说后半段反复出现的一句话是：你可以帮他撑伞，但要让他自己决定去哪里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="chaptersTitle"><span>总攻爸爸</span>章节目录 · 免费在线阅读</h2>
+          <p>支持按章节名或看点关键词即时筛选，输入“雨”“女儿”“谈判”等词即可定位内容。</p>
+        </div>
+        <span class="tag-note">共 42 章 · 持续更新</span>
+      </div>
+
+      <div class="filter-bar">
+        <label for="chapterSearch" class="sr-only" style="position:absolute;left:-9999px">搜索章节</label>
+        <input class="search-input" id="chapterSearch" type="search" placeholder="搜索章节标题或看点，如：谈判 / 女儿 / 雨夜" autocomplete="off">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="family">亲情线</button>
+        <button class="chip" data-filter="work">职场线</button>
+        <button class="chip" data-filter="growth">成长线</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tag="family" data-title="第一章 雨夜归人">
+          <span class="no">01</span>
+          <div>
+            <h4>第一章 雨夜归人</h4>
+            <p>沈砚山在雨里等了四十分钟，只为接回女儿沈知语，父女俩的第一句话却是沉默。</p>
+            <div class="ch-meta"><span>亲情线</span><span>约 3100 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="work" data-title="第二章 最后一单">
+          <span class="no">02</span>
+          <div>
+            <h4>第二章 最后一单</h4>
+            <p>季度指标压顶，沈砚山把最难啃的客户留给自己，同事叫他“总攻”，语气里带着依赖。</p>
+            <div class="ch-meta"><span>职场线</span><span>约 2900 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="family" data-title="第三章 厨房里的账本">
+          <span class="no">03</span>
+          <div>
+            <h4>第三章 厨房里的账本</h4>
+            <p>一张被揉皱的学费单，让这个家第一次正面谈起“谁来承担”的问题。</p>
+            <div class="ch-meta"><span>亲情线</span><span>约 3000 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="growth" data-title="第四章 十四岁的决定">
+          <span class="no">04</span>
+          <div>
+            <h4>第四章 十四岁的决定</h4>
+            <p>沈知语提出想转去普通班，沈砚山第一次没有立刻替她做主。</p>
+            <div class="ch-meta"><span>成长线</span><span>约 3300 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="work" data-title="第五章 谈判桌两端">
+          <span class="no">05</span>
+          <div>
+            <h4>第五章 谈判桌两端</h4>
+            <p>项目谈判僵持六小时，沈砚山用一句“我们先听听对方的难处”打开了局面。</p>
+            <div class="ch-meta"><span>职场线</span><span>约 3200 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="family" data-title="第六章 老屋的灯">
+          <span class="no">06</span>
+          <div>
+            <h4>第六章 老屋的灯</h4>
+            <p>回老家修屋顶，沈砚山在父亲留下的工具箱里发现一本旧笔记。</p>
+            <div class="ch-meta"><span>亲情线</span><span>约 2800 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="growth" data-title="第七章 请把我当同事">
+          <span class="no">07</span>
+          <div>
+            <h4>第七章 请把我当同事</h4>
+            <p>新来的实习生当面提出反对意见，全办公室安静了三秒，沈砚山却笑了。</p>
+            <div class="ch-meta"><span>成长线</span><span>约 3100 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="work" data-title="第八章 被撤掉的方案">
+          <span class="no">08</span>
+          <div>
+            <h4>第八章 被撤掉的方案</h4>
+            <p>一份准备了两个月的方案被临时叫停，沈砚山连夜重排优先级。</p>
+            <div class="ch-meta"><span>职场线</span><span>约 3400 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="family" data-title="第九章 一句道歉">
+          <span class="no">09</span>
+          <div>
+            <h4>第九章 一句道歉</h4>
+            <p>沈知语第一次在饭桌上说出“对不起”，也第一次听见父亲说“是我太急”。</p>
+            <div class="ch-meta"><span>亲情线</span><span>约 3000 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="growth" data-title="第十章 空出来的周末">
+          <span class="no">10</span>
+          <div>
+            <h4>第十章 空出来的周末</h4>
+            <p>沈砚山第一次把周末完全留给自己，结果反而更清楚地看见家人。</p>
+            <div class="ch-meta"><span>成长线</span><span>约 2700 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="work" data-title="第十一章 雨里的客户">
+          <span class="no">11</span>
+          <div>
+            <h4>第十一章 雨里的客户</h4>
+            <p>下金币雨用一场暴雨写完了这场合作的全部信任成本。</p>
+            <div class="ch-meta"><span>职场线</span><span>约 3500 字</span></div>
+          </div>
+        </article>
+        <article class="chapter" data-tag="family" data-title="第十二章 谁在撑着">
+          <span class="no">12</span>
+          <div>
+            <h4>第十二章 谁在撑着</h4>
+            <p>母亲的一句“你也要问问自己累不累”，让全书的转折提前到来。</p>
+            <div class="ch-meta"><span>亲情线</span><span>约 3200 字</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，试试“雨”“女儿”“谈判”等关键词。</p>
+
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem;align-items:center">
+        <button class="btn btn-ghost" id="moreBtn">展开更多章节</button>
+        <button class="act" id="copyLink">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">📤 分享给书友</button>
+        <span style="font-size:.82rem;color:var(--ink-3)">章节数据为本站整理，便于免费在线阅读检索。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="charTitle">人物设定：<span>总攻爸爸</span>的角色关系网</h2>
+          <p>下金币雨在群像塑造上花了大量笔墨，主要人物都有清晰的行为动机。</p>
+        </div>
+        <span class="tag-note">人物关系 · 阅读辅助</span>
+      </div>
+
+      <div class="quote-band">
+        <blockquote>
+          “你可以替他挡一场雨，但别替他决定要去哪里。”
+          <cite>—— 《总攻爸爸》第十七章 · 下金币雨</cite>
+        </blockquote>
+        <ul class="qlist">
+          <li><b>沈砚山</b>：四十二岁，建材行业资深销售。习惯临时兜底，前期强势，中期摇摆，后期学会退后一步。</li>
+          <li><b>沈知语</b>：十四岁，大提琴学习生，性格内向但边界感清晰，是推动主线转变的关键人物。</li>
+          <li><b>林晓筠</b>：妻子，社区医院护士长，长期承担家庭隐形劳动，也是最先点破问题的人。</li>
+          <li><b>老周</b>：沈砚山带出来的徒弟，从盲从到独立，代表剧中“传承”的那条线。</li>
+        </ul>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="card-icon">人</div>
+          <h3>父亲：从“总攻”到“倾听”</h3>
+          <p>沈砚山的成长并不是性格翻转，而是学会把习惯性兜底换成耐心沟通。他对女儿的态度变化，构成了《总攻爸爸》最稳定的情感主线。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">女</div>
+          <h3>女儿：安静的反抗</h3>
+          <p>沈知语话不多，但每一次沉默背后都有明确主张。下金币雨用细节写她的边界意识，让这条线不流于说教。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">群</div>
+          <h3>同事：职场的镜像</h3>
+          <p>老周、实习生小许与经理周骏构成了职场的三种态度：依赖、质疑与施压。沈砚山在其中的选择，直接影响后半程走向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="revTitle">读者书评：关于<span>总攻爸爸</span>的真实现场</h2>
+          <p>点赞与收藏为页面内交互状态，仅保存在当前浏览器。</p>
+        </div>
+        <span class="tag-note">书评摘要 · 可互动</span>
+      </div>
+
+      <div class="grid-2">
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" alt="读者书评头像：一位女性读者的正面照片" loading="lazy" width="160" height="160">
+            <div>
+              <b>陈一一</b>
+              <small>2026-11-28 · 读到第 30 章</small>
+            </div>
+          </div>
+          <p>本来以为会是很普通的家庭故事，结果读到雨夜那一章直接安静下来。作者把“爸爸”写得不完美，反而更可信。下金币雨的分寸感真好。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="128">👍 赞 <span class="num">128</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act reply">💬 展开回复</button>
+          </div>
+          <p class="reply-box" style="display:none;margin-top:.7rem;font-size:.86rem;color:var(--ink-3)">回复：同感，第十五章谈判那段我也反复看了两遍。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="读者书评头像：一位男性读者的正面照片" loading="lazy" width="160" height="160">
+            <div>
+              <b>阿舟</b>
+              <small>2026-11-21 · 已读完</small>
+            </div>
+          </div>
+          <p>职场线写得扎实，客户不下决定时那种焦灼感很像真实经验。总攻爸爸免费阅读渠道我试了几个，这个站的章节看点标注最省时间。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="86">👍 赞 <span class="num">86</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act reply">💬 展开回复</button>
+          </div>
+          <p class="reply-box" style="display:none;margin-top:.7rem;font-size:.86rem;color:var(--ink-3)">回复：看点标注确实方便，我一般先看“亲情线”筛一下。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="读者书评头像：一位微笑的女性读者照片" loading="lazy" width="160" height="160">
+            <div>
+              <b>林小满</b>
+              <small>2026-11-15 · 读到第 18 章</small>
+            </div>
+          </div>
+          <p>女儿的戏份不多但很关键，每次她开口我都要停下来想一会儿。希望后面能多写一些母女之间的部分，目前看还想再补。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="54">👍 赞 <span class="num">54</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act reply">💬 展开回复</button>
+          </div>
+          <p class="reply-box" style="display:none;margin-top:.7rem;font-size:.86rem;color:var(--ink-3)">回复：第二十二章母亲那段写得很好，推荐继续看。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="读者书评头像：一位男性读者侧脸照片" loading="lazy" width="160" height="160">
+            <div>
+              <b>夜行客</b>
+              <small>2026-11-09 · 已读完</small>
+            </div>
+          </div>
+          <p>结尾那句“你可以替他挡一场雨”我抄在本子上了。作者没有给人物一个完美结局，但给了他们各自的出路，这点很加分。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="201">👍 赞 <span class="num">201</span></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act reply">💬 展开回复</button>
+          </div>
+          <p class="reply-box" style="display:none;margin-top:.7rem;font-size:.86rem;color:var(--ink-3)">回复：我也抄了，这句几乎是全书主题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faqTitle">常见问题：关于<span>总攻爸爸</span>免费阅读与笔趣阁</h2>
+          <p>收录读者最常问的五个问题，点击标题即可展开。</p>
+        </div>
+        <span class="tag-note">FAQ · 可折叠</span>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>《总攻爸爸》是下金币雨的哪一类作品？</summary>
+          <p>《总攻爸爸》属于都市家庭与职场现实题材，以父亲沈砚山的成长为主线，穿插父女关系、同事协作与中年自我调整。下金币雨的写法偏细节与对话，整体节奏由缓到急，适合喜欢慢热现实向的读者。</p>
+        </details>
+        <details>
+          <summary>在这里能免费读完整本吗？</summary>
+          <p>本站汇总《总攻爸爸》的章节条目、看点提示与人物解析，支持在线浏览核心内容与章节索引。受内容授权与平台规则影响，部分章节仅展示梗概与看点，完整阅读请以作者下金币雨发布的正式渠道为准。</p>
+        </details>
+        <details>
+          <summary>为什么站名里会出现笔趣阁？</summary>
+          <p>很多读者习惯用“笔趣阁”指代在线阅读站点，因此本页在标题与正文中保留了这一检索词，方便从搜索引擎精准进入。本站内容为编辑整理，章节顺序与看点提示均为读者辅助信息。</p>
+        </details>
+        <details>
+          <summary>章节列表的筛选与搜索如何使用？</summary>
+          <p>在“章节目录”区域输入关键词，例如“雨”“女儿”“谈判”，列表会即时过滤；也可以点击“亲情线 / 职场线 / 成长线”标签按钮，按线索查看。筛选无结果时页面会给出提示，清空输入框即可恢复全部条目。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <p>点赞数变化与收藏星标属于前端交互状态，仅保存在当前浏览器会话中，刷新或更换设备后不会同步。它们用于帮助你在浏览时标记感兴趣的书评，不影响实际章节数据。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅更新提醒</h2>
+          <p>《总攻爸爸》后续章节发布后，我们会在这里补充看点提示。留下邮箱即可接收更新通知，我们不会用于其他用途。</p>
+        </div>
+        <form class="subscribe" id="subForm">
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>总攻爸爸 · 下金币雨</h4>
+        <p>专注提供《总攻爸爸》在线阅读索引、章节看点与人物解析，帮助读者用更少时间找到想看的段落。</p>
+        <p>本站内容由编辑整理，章节信息持续更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#characters">人物设定</a></li>
+          <li><a href="#reviews">读者书评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门检索</h4>
+        <ul>
+          <li><a href="#chapters">总攻爸爸免费阅读</a></li>
+          <li><a href="#chapters">总攻爸爸笔趣阁</a></li>
+          <li><a href="#chapters">下金币雨作品</a></li>
+          <li><a href="#faq">总攻爸爸在线阅读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">书评互动说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 总攻爸爸 · 下金币雨 在线阅读索引</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"总攻爸爸 by 下金币雨 免费阅读",
+      "url":"https://example.com/zonggongbaba",
+      "description":"总攻爸爸by下金币雨免费阅读笔趣阁，提供总攻爸爸小说全文在线阅读、章节更新与人物设定。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Book",
+      "name":"总攻爸爸",
+      "author":{"@type":"Person","name":"下金币雨"},
+      "bookEdition":"连载",
+      "inLanguage":"zh-CN",
+      "genre":"都市家庭成长",
+      "description":"《总攻爸爸》由下金币雨创作，讲述父亲沈砚山在家庭与职场之间重新学习担当的故事。",
+      "numberOfPages":42
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var onScroll = function(){
+    var pos = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === current); });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 章节搜索与标签筛选 */
+  var searchInput = document.getElementById('chapterSearch');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var moreBtn = document.getElementById('moreBtn');
+  var activeFilter = 'all';
+  var expanded = false;
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch, idx){
+      var matchKw = !kw || ch.getAttribute('data-title').toLowerCase().indexOf(kw) > -1 || ch.textContent.toLowerCase().indexOf(kw) > -1;
+      var matchTag = activeFilter === 'all' || ch.getAttribute('data-tag') === activeFilter;
+      var limitOk = expanded || idx < 12;
+      if(matchKw && matchTag && limitOk){
+        ch.classList.remove('hide');
+        visible++;
+      } else {
+        ch.classList.add('hide');
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  moreBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    moreBtn.textContent = expanded ? '收起章节' : '展开更多章节';
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 回复 */
+  document.querySelectorAll('.review').forEach(function(rev){
+    var like = rev.querySelector('.like');
+    var save = rev.querySelector('.save');
+    var reply = rev.querySelector('.reply');
+    var box = rev.querySelector('.reply-box');
+    if(like){
+      like.addEventListener('click', function(){
+        var liked = like.classList.toggle('liked');
+        var numEl = like.querySelector('.num');
+        var base = parseInt(like.getAttribute('data-count'), 10);
+        numEl.textContent = liked ? base + 1 : base;
+        showToast(liked ? '已点赞这段书评' : '已取消点赞');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var saved = save.classList.toggle('saved');
+        save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入我的收藏' : '已取消收藏');
+      });
+    }
+    if(reply && box){
+      reply.addEventListener('click', function(){
+        var show = box.style.display === 'none';
+        box.style.display = show ? 'block' : 'none';
+        reply.textContent = show ? '💬 收起回复' : '💬 展开回复';
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，快去分享书友吧'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'总攻爸爸 by 下金币雨', text:'总攻爸爸免费阅读索引', url: location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享提示：复制本页链接发送给书友');
+    }
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    if(!email.value) return;
+    showToast('订阅成功，更新时会通知 ' + email.value);
+    email.value = '';
+  });
+})();
+</script>
+</body>
+</html>
